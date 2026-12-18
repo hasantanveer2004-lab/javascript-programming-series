@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1 id="heading">JavaScript DOM Manipulation</h1>
+
+        <button onclick="changeText()">Change Heading</button>
+
+        <button onclick="changeColor()">Change Background</button>
+
+        <button onclick="changeTextColor()">Change Text Color</button>
+
+        <hr>
+
+        <h2>My Favorite Fruits</h2>
+
+        <input type="text" id="fruitInput"
+        placeholder="Enter fruit name">
+
+        <button onclick="addFruit()">Add Fruit</button>
+
+        <ul id="fruitList">
+            <li>Apple <button onclick="removeFruit(this)">Delete</button></li>
+            <li>Mango <button onclick="removeFruit(this)">Delete</button></li>
+            <li>Banana <button onclick="removeFruit(this)">Delete</button></li>
+        </ul>
+
+        <hr>
+
+        <p id="myPara">
+            JavaScript DOM allows us to change HTML elements.
+        </p>
+
+        <button onclick="hidePara()">Hide Paragraph</button>
+        <button onclick="showPara()">Show Paragraph</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

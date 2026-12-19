@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>JavaScript Events Practice</h1>
+
+    <!-- Click Event -->
+    <button onclick="clickEvent()">Click Me</button>
+
+    <!-- Double Click Event -->
+    <button ondblclick="doubleClick()">Double Click</button>
+
+    <!-- Mouse Over Event -->
+    <h2 onmouseover="mouseOver(this)"
+        onmouseout="mouseOut(this)">
+        Move Mouse Over Me
+    </h2>
+
+    <!-- Change Event -->
+    <select onchange="changeColor(this)">
+        <option value="">Select Color</option>
+        <option value="red">Red</option>
+        <option value="blue">Blue</option>
+        <option value="green">Green</option>
+    </select>
+
+    <!-- Key Up Event -->
+    <br><br>
+    <input type="text"
+        id="myInput"
+        placeholder="Type something"
+        onkeyup="showText()">
+
+    <h3 id="output"></h3>
+
+    <script src="script.js"></script>
+</body>
+</html>

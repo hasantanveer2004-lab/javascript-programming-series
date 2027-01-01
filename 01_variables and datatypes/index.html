@@ -4,23 +4,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JavaScript Variables & Data Types</title>
+    <title>JavaScript Variables and Data Types</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="container">
+    <header>
         <h1>JavaScript Variables & Data Types</h1>
+        <p>Learn JavaScript fundamentals with practical examples.</p>
+    </header>
 
-        <h2>Variables</h2>
-        <p id="variables"></p>
+    <main>
 
-        <h2>Data Types</h2>
-        <p id="datatypes"></p>
+        <section class="card">
+            <h2>1. JavaScript Variables</h2>
+            <p>Variables are containers used to store data.</p>
 
-        <button onclick="showMessage()">Click Me</button>
-        <p id="message"></p>
-    </div>
+            <div class="example">
+                <h3>var, let and const</h3>
+                <pre><code>
+var name = "Ali";
+let age = 22;
+const country = "Pakistan";
+
+console.log(name);
+console.log(age);
+console.log(country);
+                </code></pre>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>2. JavaScript Data Types</h2>
+            <p>JavaScript has different types of data.</p>
+
+            <div class="types">
+                <div class="type-box">
+                    <h3>String</h3>
+                    <p>"Hello World"</p>
+                </div>
+
+                <div class="type-box">
+                    <h3>Number</h3>
+                    <p>100</p>
+                </div>
+
+                <div class="type-box">
+                    <h3>Boolean</h3>
+                    <p>true / false</p>
+                </div>
+
+                <div class="type-box">
+                    <h3>Undefined</h3>
+                    <p>undefined</p>
+                </div>
+
+                <div class="type-box">
+                    <h3>Null</h3>
+                    <p>null</p>
+                </div>
+
+                <div class="type-box">
+                    <h3>Object</h3>
+                    <p>{ name: "Ali" }</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>3. Checking Data Types</h2>
+            <p>We use typeof operator to check the data type.</p>
+
+            <div class="example">
+                <pre><code>
+let username = "Hasan";
+let marks = 85;
+let isPassed = true;
+
+console.log(typeof username);
+console.log(typeof marks);
+console.log(typeof isPassed);
+                </code></pre>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>4. Try It Yourself</h2>
+            <p>Enter your name and age to see the output.</p>
+
+            <input type="text" id="username" placeholder="Enter your name">
+
+            <input type="number" id="age" placeholder="Enter your age">
+
+            <button onclick="showResult()">Show Result</button>
+
+            <div id="result"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>JavaScript Programming Series | Day 01</p>
+        <p>Practice makes programming easier!</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
